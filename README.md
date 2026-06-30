@@ -1,2 +1,2 @@
 # grade-6
-https://ittechies.my.canva.site/grade6
+ittechies.my.canva.site/grade6
